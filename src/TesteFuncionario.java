@@ -1,21 +1,21 @@
 public class TesteFuncionario {
     static void main(String[] args) {
-Funcionario jose = new Funcionario();
-    jose.nome = "José";
-    jose.salario = 2500d;
+Funcionario f1 = new Funcionario();
+    f1.nome = "José";
+    f1.salario = 2500d;
 
-    Funcionario fabricio = new Funcionario();
-    fabricio.nome = "Fabricio";
-    fabricio.salario = 1900d;
+    Funcionario f2 = new Funcionario();
+    f2.nome = "Fabricio";
+    f2.salario = 1900d;
 
-    System.out.println("Nome: " + jose.nome + " Salário: " + jose.salario);
-    System.out.println("Nome: " + fabricio.nome + " Salário: " + fabricio.salario);
+    System.out.println("Nome: " + f1.nome + " Salário: " + f1.salario);
+    System.out.println("Nome: " + f2.nome + " Salário: " + f2.salario);
 
-    fabricio.aumentaSalario(1000d);
-    jose.aumentaSalario(200d);
+    f1.aumentaSalario(1000d);
+    f2.aumentaSalario(200d);
 
-    fabricio.consultaDados();
-    jose.consultaDados();
+    f1.consultaDados();
+    f2.consultaDados();
 
     }
 }
